@@ -1,0 +1,4 @@
+npm install -g pnpm
+git clone https://github.com/MeteoraAg/meteora-invent.git
+cd meteora-invent
+pnpm install
